@@ -1,0 +1,133 @@
+<div class="surface-ground min-h-screen flex align-items-center justify-content-center">
+  <div class="surface-card p-4 shadow-2 border-round w-full sm:w-11 md:w-8 lg:w-6">
+    <div class="text-center mb-4">
+      <h2 class="text-900 text-2xl font-bold mb-2">Crear cuenta</h2>
+      <p class="text-600 text-sm">
+        Registra un nuevo usuario adoptante, tutor o administrador.
+      </p>
+    </div>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" novalidate>
+      <div class="grid">
+        <div class="col-12 md:col-6">
+          <div class="field mb-3">
+            <label class="block text-900 text-sm font-medium mb-1">Nombres</label>
+            <input type="text" pInputText class="w-full" formControlName="nombres" />
+            <small class="p-error block" *ngIf="f['nombres'].touched && f['nombres'].invalid">
+              Campo obligatorio.
+            </small>
+          </div>
+        </div>
+
+        <div class="col-12 md:col-6">
+          <div class="field mb-3">
+            <label class="block text-900 text-sm font-medium mb-1">Apellidos</label>
+            <input type="text" pInputText class="w-full" formControlName="apellidos" />
+            <small class="p-error block" *ngIf="f['apellidos'].touched && f['apellidos'].invalid">
+              Campo obligatorio.
+            </small>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="field mb-3">
+            <label class="block text-900 text-sm font-medium mb-1">Correo electrónico</label>
+            <input type="email" pInputText class="w-full" formControlName="email" />
+            <small class="p-error block" *ngIf="f['email'].touched && f['email'].invalid">
+              Ingrese un correo válido.
+            </small>
+          </div>
+        </div>
+
+        <div class="col-12 md:col-6">
+          <div class="field mb-3">
+            <label class="block text-900 text-sm font-medium mb-1">Teléfono</label>
+            <input type="text" pInputText class="w-full" formControlName="telefono" />
+          </div>
+        </div>
+
+        <div class="col-12 md:col-6">
+          <div class="field mb-3">
+            <label class="block text-900 text-sm font-medium mb-1">Rol</label>
+            <select pInputText class="w-full" formControlName="rol">
+              <option value="ADOPTANTE">Adoptante</option>
+              <option value="TUTOR">Tutor</option>
+              <option value="ADMIN">Administrador</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="col-12 md:col-6">
+          <div class="field mb-3">
+            <label class="block text-900 text-sm font-medium mb-1">Contraseña</label>
+            <input type="password" pInputText class="w-full" formControlName="password" />
+            <small class="p-error block" *ngIf="f['password'].touched && f['password'].invalid">
+              Debe tener al menos 6 caracteres.
+            </small>
+          </div>
+        </div>
+
+        <div class="col-12 md:col-6">
+          <div class="field mb-3">
+            <label class="block text-900 text-sm font-medium mb-1">
+              Confirmar contraseña
+            </label>
+            <input type="password" pInputText class="w-full" formControlName="password2" />
+            <small class="p-error block" *ngIf="f['password2'].touched && f['password2'].invalid">
+              Debe confirmar la contraseña.
+            </small>
+          </div>
+        </div>
+
+        <div class="col-12 md:col-6">
+          <div class="field mb-3">
+            <label class="block text-900 text-sm font-medium mb-1">
+              NIT (solo tutor)
+            </label>
+            <input type="text" pInputText class="w-full" formControlName="nit" />
+          </div>
+        </div>
+
+        <div class="col-12 md:col-6">
+          <div class="field mb-3">
+            <label class="block text-900 text-sm font-medium mb-1">
+              CI (solo adoptante)
+            </label>
+            <input type="text" pInputText class="w-full" formControlName="ci" />
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="field-checkbox mb-3">
+            <input
+              type="checkbox"
+              id="tiene_patio"
+              formControlName="tiene_patio"
+              class="mr-2"
+            />
+            <label for="tiene_patio">Tiene patio (solo adoptante)</label>
+          </div>
+        </div>
+      </div>
+
+      <div *ngIf="error" class="p-error text-sm mb-3 text-center">
+        {{ error }}
+      </div>
+
+      <button
+        pButton
+        type="submit"
+        label="Registrar"
+        class="w-full"
+        [disabled]="loading"
+      ></button>
+    </form>
+
+    <div class="mt-3 text-center text-sm">
+      ¿Ya tienes cuenta?
+      <a (click)="goToLogin()" class="text-primary cursor-pointer">
+        Inicia sesión
+      </a>
+    </div>
+  </div>
+</div>

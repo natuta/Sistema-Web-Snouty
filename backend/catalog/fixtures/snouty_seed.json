@@ -1,0 +1,854 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "username": "tutor1",
+      "email": "tutor1@example.com",
+      "password": "tutor1pass"
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+      "username": "tutor2",
+      "email": "tutor2@example.com",
+      "password": "tutor2pass"
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 3,
+    "fields": {
+      "username": "adoptante1",
+      "email": "adoptante1@example.com",
+      "password": "adoptante1pass"
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 4,
+    "fields": {
+      "username": "adoptante2",
+      "email": "adoptante2@example.com",
+      "password": "adoptante2pass"
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 5,
+    "fields": {
+      "username": "admin",
+      "email": "admin@example.com",
+      "password": "adminpass"
+    }
+  },
+
+  {
+    "model": "catalog.perfilusuario",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "nombres": "Carlos",
+      "apellidos": "Pérez",
+      "telefono": "70000001",
+      "foto_perfil_s3": null,
+      "estado": true,
+      "created_at": "2025-01-01 10:00:00",
+      "updated_at": "2025-01-01 10:00:00"
+    }
+  },
+  {
+    "model": "catalog.perfilusuario",
+    "pk": 2,
+    "fields": {
+      "user": 2,
+      "nombres": "María",
+      "apellidos": "Gómez",
+      "telefono": "70000002",
+      "foto_perfil_s3": null,
+      "estado": true,
+      "created_at": "2025-01-01 10:05:00",
+      "updated_at": "2025-01-01 10:05:00"
+    }
+  },
+  {
+    "model": "catalog.perfilusuario",
+    "pk": 3,
+    "fields": {
+      "user": 3,
+      "nombres": "Luis",
+      "apellidos": "Rojas",
+      "telefono": "70000003",
+      "foto_perfil_s3": null,
+      "estado": true,
+      "created_at": "2025-01-01 10:10:00",
+      "updated_at": "2025-01-01 10:10:00"
+    }
+  },
+  {
+    "model": "catalog.perfilusuario",
+    "pk": 4,
+    "fields": {
+      "user": 4,
+      "nombres": "Ana",
+      "apellidos": "López",
+      "telefono": "70000004",
+      "foto_perfil_s3": null,
+      "estado": true,
+      "created_at": "2025-01-01 10:15:00",
+      "updated_at": "2025-01-01 10:15:00"
+    }
+  },
+  {
+    "model": "catalog.perfilusuario",
+    "pk": 5,
+    "fields": {
+      "user": 5,
+      "nombres": "Administrador",
+      "apellidos": "Principal",
+      "telefono": "70000005",
+      "foto_perfil_s3": null,
+      "estado": true,
+      "created_at": "2025-01-01 10:20:00",
+      "updated_at": "2025-01-01 10:20:00"
+    }
+  },
+
+  {
+    "model": "catalog.perfiltutor",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "nit": "12345601"
+    }
+  },
+  {
+    "model": "catalog.perfiltutor",
+    "pk": 2,
+    "fields": {
+      "user": 2,
+      "nit": "12345602"
+    }
+  },
+  {
+    "model": "catalog.perfiltutor",
+    "pk": 5,
+    "fields": {
+      "user": 5,
+      "nit": "99999999"
+    }
+  },
+
+  {
+    "model": "catalog.perfiladoptante",
+    "pk": 3,
+    "fields": {
+      "user": 3,
+      "ci": "7000003",
+      "tiene_patio": true,
+      "foto_factura_s3": null
+    }
+  },
+  {
+    "model": "catalog.perfiladoptante",
+    "pk": 4,
+    "fields": {
+      "user": 4,
+      "ci": "7000004",
+      "tiene_patio": false,
+      "foto_factura_s3": null
+    }
+  },
+
+  {
+    "model": "catalog.administrador",
+    "pk": 5,
+    "fields": {
+      "user": 5,
+      "tipo": "SUPERADMIN"
+    }
+  },
+
+  {
+    "model": "catalog.especie",
+    "pk": 1,
+    "fields": {
+      "nombre": "Perro"
+    }
+  },
+  {
+    "model": "catalog.especie",
+    "pk": 2,
+    "fields": {
+      "nombre": "Gato"
+    }
+  },
+  {
+    "model": "catalog.especie",
+    "pk": 3,
+    "fields": {
+      "nombre": "Conejo"
+    }
+  },
+  {
+    "model": "catalog.especie",
+    "pk": 4,
+    "fields": {
+      "nombre": "Ave"
+    }
+  },
+  {
+    "model": "catalog.especie",
+    "pk": 5,
+    "fields": {
+      "nombre": "Reptil"
+    }
+  },
+
+  {
+    "model": "catalog.raza",
+    "pk": 1,
+    "fields": {
+      "especie": 1,
+      "nombre": "Mestizo"
+    }
+  },
+  {
+    "model": "catalog.raza",
+    "pk": 2,
+    "fields": {
+      "especie": 1,
+      "nombre": "Labrador"
+    }
+  },
+  {
+    "model": "catalog.raza",
+    "pk": 3,
+    "fields": {
+      "especie": 2,
+      "nombre": "Siames"
+    }
+  },
+  {
+    "model": "catalog.raza",
+    "pk": 4,
+    "fields": {
+      "especie": 3,
+      "nombre": "Enano"
+    }
+  },
+  {
+    "model": "catalog.raza",
+    "pk": 5,
+    "fields": {
+      "especie": 4,
+      "nombre": "Canario"
+    }
+  },
+
+  {
+    "model": "catalog.ubicacion",
+    "pk": 1,
+    "fields": {
+      "direccion": "Calle 1 #100",
+      "latitud": -17.7830000,
+      "longitud": -63.1820000,
+      "created_at": "2025-01-01 09:00:00"
+    }
+  },
+  {
+    "model": "catalog.ubicacion",
+    "pk": 2,
+    "fields": {
+      "direccion": "Calle 2 #200",
+      "latitud": -17.7840000,
+      "longitud": -63.1830000,
+      "created_at": "2025-01-01 09:05:00"
+    }
+  },
+  {
+    "model": "catalog.ubicacion",
+    "pk": 3,
+    "fields": {
+      "direccion": "Av. Principal #300",
+      "latitud": -17.7850000,
+      "longitud": -63.1840000,
+      "created_at": "2025-01-01 09:10:00"
+    }
+  },
+  {
+    "model": "catalog.ubicacion",
+    "pk": 4,
+    "fields": {
+      "direccion": "Barrio Central",
+      "latitud": -17.7860000,
+      "longitud": -63.1850000,
+      "created_at": "2025-01-01 09:15:00"
+    }
+  },
+  {
+    "model": "catalog.ubicacion",
+    "pk": 5,
+    "fields": {
+      "direccion": "Zona Norte",
+      "latitud": -17.7870000,
+      "longitud": -63.1860000,
+      "created_at": "2025-01-01 09:20:00"
+    }
+  },
+
+  {
+    "model": "catalog.mascota",
+    "pk": 1,
+    "fields": {
+      "nombre": "Firulais",
+      "sexo": "M",
+      "edad_meses": 12,
+      "estado": "DISPONIBLE",
+      "fecha_registro": "2025-01-05",
+      "color": "Marrón",
+      "tamano_cm": "50.0",
+      "descripcion": "Perro juguetón y sociable",
+      "especie": 1,
+      "raza": 1,
+      "ubicacion": 1,
+      "perfil_tutor": 1,
+      "created_at": "2025-01-05 08:00:00",
+      "updated_at": "2025-01-05 08:00:00"
+    }
+  },
+  {
+    "model": "catalog.mascota",
+    "pk": 2,
+    "fields": {
+      "nombre": "Luna",
+      "sexo": "F",
+      "edad_meses": 8,
+      "estado": "DISPONIBLE",
+      "fecha_registro": "2025-01-06",
+      "color": "Negro",
+      "tamano_cm": "40.0",
+      "descripcion": "Gata tranquila y cariñosa",
+      "especie": 2,
+      "raza": 3,
+      "ubicacion": 2,
+      "perfil_tutor": 1,
+      "created_at": "2025-01-06 08:10:00",
+      "updated_at": "2025-01-06 08:10:00"
+    }
+  },
+  {
+    "model": "catalog.mascota",
+    "pk": 3,
+    "fields": {
+      "nombre": "Max",
+      "sexo": "M",
+      "edad_meses": 24,
+      "estado": "RESERVADO",
+      "fecha_registro": "2025-01-07",
+      "color": "Blanco",
+      "tamano_cm": "45.0",
+      "descripcion": "Perro muy activo",
+      "especie": 1,
+      "raza": 2,
+      "ubicacion": 3,
+      "perfil_tutor": 2,
+      "created_at": "2025-01-07 08:20:00",
+      "updated_at": "2025-01-07 08:20:00"
+    }
+  },
+  {
+    "model": "catalog.mascota",
+    "pk": 4,
+    "fields": {
+      "nombre": "Nina",
+      "sexo": "F",
+      "edad_meses": 6,
+      "estado": "DISPONIBLE",
+      "fecha_registro": "2025-01-08",
+      "color": "Gris",
+      "tamano_cm": "30.0",
+      "descripcion": "Coneja curiosa",
+      "especie": 3,
+      "raza": 4,
+      "ubicacion": 4,
+      "perfil_tutor": 2,
+      "created_at": "2025-01-08 08:30:00",
+      "updated_at": "2025-01-08 08:30:00"
+    }
+  },
+  {
+    "model": "catalog.mascota",
+    "pk": 5,
+    "fields": {
+      "nombre": "Paco",
+      "sexo": "M",
+      "edad_meses": 36,
+      "estado": "INACTIVO",
+      "fecha_registro": "2025-01-09",
+      "color": "Verde",
+      "tamano_cm": "20.0",
+      "descripcion": "Loro hablador",
+      "especie": 4,
+      "raza": 5,
+      "ubicacion": 5,
+      "perfil_tutor": 1,
+      "created_at": "2025-01-09 08:40:00",
+      "updated_at": "2025-01-09 08:40:00"
+    }
+  },
+
+  {
+    "model": "catalog.fotomascota",
+    "pk": 1,
+    "fields": {
+      "mascota": 1,
+      "s3_url": "https://s3.amazonaws.com/snouty/fotos/firulais1.jpg",
+      "fecha": "2025-01-05"
+    }
+  },
+  {
+    "model": "catalog.fotomascota",
+    "pk": 2,
+    "fields": {
+      "mascota": 2,
+      "s3_url": "https://s3.amazonaws.com/snouty/fotos/luna1.jpg",
+      "fecha": "2025-01-06"
+    }
+  },
+  {
+    "model": "catalog.fotomascota",
+    "pk": 3,
+    "fields": {
+      "mascota": 3,
+      "s3_url": "https://s3.amazonaws.com/snouty/fotos/max1.jpg",
+      "fecha": "2025-01-07"
+    }
+  },
+  {
+    "model": "catalog.fotomascota",
+    "pk": 4,
+    "fields": {
+      "mascota": 4,
+      "s3_url": "https://s3.amazonaws.com/snouty/fotos/nina1.jpg",
+      "fecha": "2025-01-08"
+    }
+  },
+  {
+    "model": "catalog.fotomascota",
+    "pk": 5,
+    "fields": {
+      "mascota": 5,
+      "s3_url": "https://s3.amazonaws.com/snouty/fotos/paco1.jpg",
+      "fecha": "2025-01-09"
+    }
+  },
+
+  {
+    "model": "catalog.historialmedico",
+    "pk": 1,
+    "fields": {
+      "aws_s3_file": "https://s3.amazonaws.com/snouty/historiales/historial1.pdf"
+    }
+  },
+  {
+    "model": "catalog.historialmedico",
+    "pk": 2,
+    "fields": {
+      "aws_s3_file": "https://s3.amazonaws.com/snouty/historiales/historial2.pdf"
+    }
+  },
+  {
+    "model": "catalog.historialmedico",
+    "pk": 3,
+    "fields": {
+      "aws_s3_file": null
+    }
+  },
+  {
+    "model": "catalog.historialmedico",
+    "pk": 4,
+    "fields": {
+      "aws_s3_file": null
+    }
+  },
+  {
+    "model": "catalog.historialmedico",
+    "pk": 5,
+    "fields": {
+      "aws_s3_file": "https://s3.amazonaws.com/snouty/historiales/historial5.pdf"
+    }
+  },
+
+  {
+    "model": "catalog.cartillamedica",
+    "pk": 1,
+    "fields": {
+      "mascota": 1,
+      "historial_medico": 1,
+      "esterilizado": true,
+      "enfermedades_anteriores": "Ninguna reportada",
+      "actitud": "ASTENICO",
+      "alergias": null,
+      "condicion_corporal": "NORMAL",
+      "peso_kg": "12.50",
+      "estado_deshidratacion": "NORMAL",
+      "mucosa_oral_conjuntival": "Normal",
+      "mucosa_intima": "Normal",
+      "mucosa_rectal": "Normal",
+      "mucosa_ojos": "Normal",
+      "mucosa_nodulos": "Normal",
+      "mucosa_piel": "Normal",
+      "locomocion": "Normal",
+      "temperatura_c": "38.5",
+      "frec_cardiaca_lpm": 80,
+      "frec_respiratoria_rpm": 20,
+      "fecha": "2025-01-10"
+    }
+  },
+  {
+    "model": "catalog.cartillamedica",
+    "pk": 2,
+    "fields": {
+      "mascota": 2,
+      "historial_medico": 2,
+      "esterilizado": false,
+      "enfermedades_anteriores": null,
+      "actitud": "LINFATICO",
+      "alergias": "Polvo",
+      "condicion_corporal": "DELGADO",
+      "peso_kg": "4.20",
+      "estado_deshidratacion": "5",
+      "mucosa_oral_conjuntival": "Normal",
+      "mucosa_intima": "Normal",
+      "mucosa_rectal": "Normal",
+      "mucosa_ojos": "Normal",
+      "mucosa_nodulos": "Normal",
+      "mucosa_piel": "Normal",
+      "locomocion": "Normal",
+      "temperatura_c": "38.0",
+      "frec_cardiaca_lpm": 90,
+      "frec_respiratoria_rpm": 22,
+      "fecha": "2025-01-11"
+    }
+  },
+  {
+    "model": "catalog.cartillamedica",
+    "pk": 3,
+    "fields": {
+      "mascota": 3,
+      "historial_medico": 3,
+      "esterilizado": true,
+      "enfermedades_anteriores": "Leve dermatitis",
+      "actitud": "APOPLETICO",
+      "alergias": null,
+      "condicion_corporal": "OBESO",
+      "peso_kg": "30.00",
+      "estado_deshidratacion": "6-7",
+      "mucosa_oral_conjuntival": "Normal",
+      "mucosa_intima": "Normal",
+      "mucosa_rectal": "Normal",
+      "mucosa_ojos": "Normal",
+      "mucosa_nodulos": "Normal",
+      "mucosa_piel": "Normal",
+      "locomocion": "Normal",
+      "temperatura_c": "39.0",
+      "frec_cardiaca_lpm": 85,
+      "frec_respiratoria_rpm": 18,
+      "fecha": "2025-01-12"
+    }
+  },
+  {
+    "model": "catalog.cartillamedica",
+    "pk": 4,
+    "fields": {
+      "mascota": 4,
+      "historial_medico": 4,
+      "esterilizado": false,
+      "enfermedades_anteriores": null,
+      "actitud": "LINFATICO",
+      "alergias": null,
+      "condicion_corporal": "NORMAL",
+      "peso_kg": "2.50",
+      "estado_deshidratacion": "NORMAL",
+      "mucosa_oral_conjuntival": "Normal",
+      "mucosa_intima": "Normal",
+      "mucosa_rectal": "Normal",
+      "mucosa_ojos": "Normal",
+      "mucosa_nodulos": "Normal",
+      "mucosa_piel": "Normal",
+      "locomocion": "Normal",
+      "temperatura_c": "38.2",
+      "frec_cardiaca_lpm": 100,
+      "frec_respiratoria_rpm": 28,
+      "fecha": "2025-01-13"
+    }
+  },
+  {
+    "model": "catalog.cartillamedica",
+    "pk": 5,
+    "fields": {
+      "mascota": 5,
+      "historial_medico": 5,
+      "esterilizado": true,
+      "enfermedades_anteriores": "Fractura antigua",
+      "actitud": "ASTENICO",
+      "alergias": null,
+      "condicion_corporal": "CAQUECTICO",
+      "peso_kg": "0.80",
+      "estado_deshidratacion": "8-9",
+      "mucosa_oral_conjuntival": "Normal",
+      "mucosa_intima": "Normal",
+      "mucosa_rectal": "Normal",
+      "mucosa_ojos": "Normal",
+      "mucosa_nodulos": "Normal",
+      "mucosa_piel": "Normal",
+      "locomocion": "Normal",
+      "temperatura_c": "39.5",
+      "frec_cardiaca_lpm": 120,
+      "frec_respiratoria_rpm": 30,
+      "fecha": "2025-01-14"
+    }
+  },
+
+  {
+    "model": "catalog.vacuna",
+    "pk": 1,
+    "fields": {
+      "cartilla_medica": 1,
+      "tipo": "Antirrábica",
+      "producto": "Vacuna A",
+      "fecha_aplicacion": "2025-01-10",
+      "proxima_dosis": "2026-01-10",
+      "veterinaria": "Vet Central"
+    }
+  },
+  {
+    "model": "catalog.vacuna",
+    "pk": 2,
+    "fields": {
+      "cartilla_medica": 2,
+      "tipo": "Polivalente",
+      "producto": "Vacuna B",
+      "fecha_aplicacion": "2025-01-11",
+      "proxima_dosis": "2025-07-11",
+      "veterinaria": "Vet Central"
+    }
+  },
+  {
+    "model": "catalog.vacuna",
+    "pk": 3,
+    "fields": {
+      "cartilla_medica": 3,
+      "tipo": "Antirrábica",
+      "producto": "Vacuna C",
+      "fecha_aplicacion": "2025-01-12",
+      "proxima_dosis": "2026-01-12",
+      "veterinaria": "Vet Norte"
+    }
+  },
+  {
+    "model": "catalog.vacuna",
+    "pk": 4,
+    "fields": {
+      "cartilla_medica": 4,
+      "tipo": "Refuerzo",
+      "producto": "Vacuna D",
+      "fecha_aplicacion": "2025-01-13",
+      "proxima_dosis": null,
+      "veterinaria": "Vet Sur"
+    }
+  },
+  {
+    "model": "catalog.vacuna",
+    "pk": 5,
+    "fields": {
+      "cartilla_medica": 5,
+      "tipo": "Control",
+      "producto": "Vacuna E",
+      "fecha_aplicacion": "2025-01-14",
+      "proxima_dosis": "2025-07-14",
+      "veterinaria": "Vet Central"
+    }
+  },
+
+  {
+    "model": "catalog.solicitudadopcion",
+    "pk": 1,
+    "fields": {
+      "mascota": 1,
+      "perfil_adoptante": 3,
+      "estado": "PENDIENTE",
+      "motivacion": "Busco un compañero para mi familia.",
+      "created_at": "2025-01-15 09:00:00",
+      "updated_at": "2025-01-15 09:00:00"
+    }
+  },
+  {
+    "model": "catalog.solicitudadopcion",
+    "pk": 2,
+    "fields": {
+      "mascota": 2,
+      "perfil_adoptante": 3,
+      "estado": "APROBADA",
+      "motivacion": "Quiero darle un hogar responsable.",
+      "created_at": "2025-01-16 09:10:00",
+      "updated_at": "2025-01-17 10:00:00"
+    }
+  },
+  {
+    "model": "catalog.solicitudadopcion",
+    "pk": 3,
+    "fields": {
+      "mascota": 3,
+      "perfil_adoptante": 4,
+      "estado": "RECHAZADA",
+      "motivacion": "Me encantan los animales grandes.",
+      "created_at": "2025-01-17 09:20:00",
+      "updated_at": "2025-01-18 11:00:00"
+    }
+  },
+  {
+    "model": "catalog.solicitudadopcion",
+    "pk": 4,
+    "fields": {
+      "mascota": 4,
+      "perfil_adoptante": 4,
+      "estado": "CANCELADA",
+      "motivacion": "Cambio de domicilio.",
+      "created_at": "2025-01-18 09:30:00",
+      "updated_at": "2025-01-19 12:00:00"
+    }
+  },
+  {
+    "model": "catalog.solicitudadopcion",
+    "pk": 5,
+    "fields": {
+      "mascota": 5,
+      "perfil_adoptante": 3,
+      "estado": "PENDIENTE",
+      "motivacion": "Experiencia con aves, quiero adoptar a Paco.",
+      "created_at": "2025-01-19 09:40:00",
+      "updated_at": "2025-01-19 09:40:00"
+    }
+  },
+
+  {
+    "model": "catalog.notificacion",
+    "pk": 1,
+    "fields": {
+      "solicitud": 1,
+      "perfil_tutor": 1,
+      "tipo": "NUEVA_SOLICITUD",
+      "titulo": "Nueva solicitud para Firulais",
+      "cuerpo": "El adoptante 3 ha enviado una solicitud para Firulais.",
+      "creada_en": "2025-01-15 09:05:00",
+      "leida": false
+    }
+  },
+  {
+    "model": "catalog.notificacion",
+    "pk": 2,
+    "fields": {
+      "solicitud": 2,
+      "perfil_tutor": 1,
+      "tipo": "ESTADO_CAMBIO",
+      "titulo": "Solicitud aprobada para Luna",
+      "cuerpo": "La solicitud de adopción para Luna ha sido aprobada.",
+      "creada_en": "2025-01-17 10:10:00",
+      "leida": false
+    }
+  },
+  {
+    "model": "catalog.notificacion",
+    "pk": 3,
+    "fields": {
+      "solicitud": 3,
+      "perfil_tutor": 2,
+      "tipo": "ESTADO_CAMBIO",
+      "titulo": "Solicitud rechazada para Max",
+      "cuerpo": "La solicitud de adopción para Max fue rechazada.",
+      "creada_en": "2025-01-18 11:10:00",
+      "leida": true
+    }
+  },
+  {
+    "model": "catalog.notificacion",
+    "pk": 4,
+    "fields": {
+      "solicitud": 4,
+      "perfil_tutor": 2,
+      "tipo": "ESTADO_CAMBIO",
+      "titulo": "Solicitud cancelada para Nina",
+      "cuerpo": "El adoptante canceló la solicitud para Nina.",
+      "creada_en": "2025-01-19 12:10:00",
+      "leida": false
+    }
+  },
+  {
+    "model": "catalog.notificacion",
+    "pk": 5,
+    "fields": {
+      "solicitud": 5,
+      "perfil_tutor": 1,
+      "tipo": "NUEVA_SOLICITUD",
+      "titulo": "Nueva solicitud para Paco",
+      "cuerpo": "El adoptante 3 ha enviado una solicitud para Paco.",
+      "creada_en": "2025-01-19 09:45:00",
+      "leida": false
+    }
+  },
+
+  {
+    "model": "catalog.valoracion",
+    "pk": 1,
+    "fields": {
+      "usuario": 3,
+      "puntuacion": 5,
+      "comentario": "Excelente experiencia con la adopción.",
+      "creado_en": "2025-01-20 10:00:00"
+    }
+  },
+  {
+    "model": "catalog.valoracion",
+    "pk": 2,
+    "fields": {
+      "usuario": 4,
+      "puntuacion": 4,
+      "comentario": "Buen servicio, pero podría mejorar la comunicación.",
+      "creado_en": "2025-01-21 11:00:00"
+    }
+  },
+  {
+    "model": "catalog.valoracion",
+    "pk": 3,
+    "fields": {
+      "usuario": 1,
+      "puntuacion": 5,
+      "comentario": "Contento con el seguimiento de las mascotas.",
+      "creado_en": "2025-01-22 12:00:00"
+    }
+  },
+  {
+    "model": "catalog.valoracion",
+    "pk": 4,
+    "fields": {
+      "usuario": 2,
+      "puntuacion": 3,
+      "comentario": "Algunas funciones podrían ser más claras.",
+      "creado_en": "2025-01-23 13:00:00"
+    }
+  },
+  {
+    "model": "catalog.valoracion",
+    "pk": 5,
+    "fields": {
+      "usuario": 5,
+      "puntuacion": 5,
+      "comentario": "El sistema funciona muy bien para administración.",
+      "creado_en": "2025-01-24 14:00:00"
+    }
+  }
+]

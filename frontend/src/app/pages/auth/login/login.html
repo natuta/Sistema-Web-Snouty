@@ -1,0 +1,106 @@
+<!-- LOGIN TOTALMENTE CENTRADO -->
+<div
+  class="surface-ground"
+  style="
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+  "
+>
+  <div
+    class="surface-card shadow-3 p-4"
+    style="
+      width: 100%;
+      max-width: 420px;
+      border-radius: 14px;
+    "
+  >
+    <!-- HEADER -->
+    <div class="text-center mb-4">
+      <img
+        src="assets/layout/images/logo-dark.svg"
+        alt="logo"
+        style="width: 70px; height: auto; margin-bottom: 1rem;"
+      />
+      <h2 class="text-900 font-bold text-2xl m-0">Iniciar sesión</h2>
+      <p class="text-sm text-600 mt-2">Bienvenido a Snouty 🐾</p>
+    </div>
+
+    <!-- FORM -->
+    <form
+      [formGroup]="form"
+      (ngSubmit)="onSubmit()"
+      class="p-fluid"
+      style="display:flex; flex-direction:column; gap:1rem;"
+    >
+      <!-- Email -->
+      <div style="display:flex; flex-direction:column; gap:0.25rem;">
+        <label class="text-900 text-sm font-medium">Correo electrónico</label>
+        <span class="p-input-icon-left w-full">
+          <i class="pi pi-envelope"></i>
+          <input
+            type="email"
+            class="w-full"
+            pInputText
+            formControlName="email"
+            placeholder="usuario@correo.com"
+          />
+        </span>
+        <small class="p-error" *ngIf="f['email'].touched && f['email'].invalid">
+          Ingresa un correo válido.
+        </small>
+      </div>
+
+      <!-- Password -->
+      <div style="display:flex; flex-direction:column; gap:0.25rem;">
+        <div class="flex align-items-center justify-content-between">
+          <label class="text-900 text-sm font-medium">Contraseña</label>
+
+          <a class="text-xs text-primary cursor-pointer"
+             (click)="goToForgot()">
+            ¿Olvidaste tu contraseña?
+          </a>
+        </div>
+
+        <span class="p-input-icon-left w-full">
+          <i class="pi pi-lock"></i>
+          <input
+            type="password"
+            pInputText
+            class="w-full"
+            formControlName="password"
+            placeholder="********"
+          />
+        </span>
+
+        <small class="p-error" *ngIf="f['password'].touched && f['password'].invalid">
+          La contraseña es obligatoria.
+        </small>
+      </div>
+
+      <!-- Error general -->
+      <div *ngIf="error" class="p-error text-center text-sm">
+        {{ error }}
+      </div>
+
+      <!-- Botón -->
+      <button
+        pButton
+        label="Ingresar"
+        class="w-full"
+        type="submit"
+        [disabled]="loading"
+      ></button>
+    </form>
+
+    <!-- Registro -->
+    <div class="text-center mt-3 text-sm">
+      ¿No tienes cuenta?
+      <a class="cursor-pointer text-primary" (click)="goToRegister()">
+        Regístrate aquí
+      </a>
+    </div>
+  </div>
+</div>
